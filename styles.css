@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #fbeff6;
+    color: #333;
+    line-height: 1.6;
+    padding: 20px;
+}
+
+#main {
+    max-width: 900px;
+    margin: auto;
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+}
+
+#title {
+    text-align: center;
+    font-size: 3rem;
+    margin-bottom: 10px;
+    color: #b50087;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #666;
+    margin-bottom: 30px;
+}
+
+#img-div {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#image {
+    max-width: 100%;
+    display: block;
+    margin: auto;
+    border-radius: 12px;
+}
+
+#img-caption {
+    margin-top: 10px;
+    font-size: 0.9rem;
+    color: #555;
+}
+
+#tribute-info {
+    margin-top: 20px;
+}
+
+h2, h3 {
+    color: #b50087;
+    margin-top: 20px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+#tribute-link {
+    display: block;
+    text-align: center;
+    margin-top: 40px;
+    padding: 12px;
+    border-radius: 8px;
+    background-color: #b50087;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#tribute-link:hover {
+    background-color: #8a0068;
+}
